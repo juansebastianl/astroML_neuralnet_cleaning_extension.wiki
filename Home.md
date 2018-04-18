@@ -23,10 +23,10 @@ Fetches the spectra from fetch_sdss_spectrum for the given stars
 **input**: a DataFrame of values from fetch_sdss_sspp
 
 **output**: a list of the form 
-'''
+```
               [ (StarIndex (matching that of the index of the given star in sample_spectra),
                   [(wavelength, magnitude)]) ]
-'''
+```
 
 ### `returnSpectraBins(sample_spectra_data, bin_number)`
 
@@ -42,6 +42,6 @@ Takes the data from returnSampleSpectra and bins it according to returnSpectraBi
 **input**: output of returnSampleSpectra, the output of returnSpectraBins
 
 **output**: a list of the form 
-'''
+```
             [(starIndex, [average magnitude for each bin])]
-'''
+```
